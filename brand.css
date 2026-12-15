@@ -1,0 +1,203 @@
+/* Madina Institute Website Brand Kit */
+
+:root{
+  --navy:#092145;
+  --blue:#1857A7;
+  --sky:#369FF0;
+  --prayer:#205FAE;
+  --pale:#EAF4FE;
+  --mist:#F2F7FD;
+  --line:#D9E6F7;
+  --track:#E3EDF9;
+  --heading:#082044;
+  --body:#455879;
+  --link:#1756A6;
+  --display:"Source Serif 4",Georgia,serif;
+  --sans:"Source Sans 3",Arial,sans-serif;
+  --arabic:"Amiri",serif;
+  --ink:var(--heading);
+  --deep:var(--navy);
+  --bright:var(--sky);
+  --muted:var(--body);
+}
+
+.bluehour{
+  --display:"Source Serif 4",Georgia,serif;
+  --sans:"Source Sans 3",Arial,sans-serif;
+  --deep:#092145;
+  --blue:#1857A7;
+  --pale:#EAF4FE;
+  --muted:#455879;
+  --line:#D9E6F7;
+  --ink:#082044;
+  --bright:#369FF0;
+}
+body{font:400 18px/1.6 "Source Sans 3",Arial,sans-serif;color:var(--body);background:#fff}
+h1,h2,h3,
+.bluehour h1,.bluehour h2,.bluehour h3,
+.bluehour .civic h2,.bluehour .programs h2,.bluehour .photo-heading h2,
+.bluehour .learning-intro h2,.bluehour .learning-intro h2 em,
+.give-area .support h2,.give-area .support h2 em,.fx-cta h2{
+  font-family:"Source Serif 4",Georgia,serif;
+  font-weight:700;
+  color:var(--heading);
+  letter-spacing:-.03em;
+}
+h1{font-size:clamp(40px,5vw,72px);line-height:1.05}
+h2{font-size:clamp(32px,4vw,48px);line-height:1.08}
+h3{font-size:26px;line-height:1.2}
+p{font-size:18px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.icon{stroke-width:1.75}
+
+.topbar{background:var(--navy);color:#fff;font-size:14px;line-height:1.4}
+.topbar .wrap{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.topbar-address{display:inline-flex;align-items:center;gap:8px}
+.topbar-address .icon{width:14px;height:14px}
+.topbar-ar{font-family:var(--arabic);font-size:22px;line-height:1.4}
+
+.bluehour .site-header,.bluehour .site-header.is-scrolled{background:#fff;color:var(--heading);border-bottom:0;box-shadow:none}
+.bluehour .site-header:after{display:none}
+.scroll-progress{background:var(--blue);box-shadow:none}
+.site-header .mainbar{min-height:96px}
+.brand-type{display:none}
+.brand-mark{height:48px;width:auto;max-width:220px;object-fit:contain;filter:none}
+.site-header .desktop-nav{background:transparent;border:0;box-shadow:none;gap:8px;padding:0}
+.site-header .nav-link{color:var(--heading);font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border-radius:999px;text-decoration:none}
+.site-header .nav-link:hover{background:var(--mist);color:var(--heading)}
+.site-header .nav-link[aria-current]{color:var(--heading);background:var(--pale);box-shadow:none}
+.site-header .search-open,.site-header .menu-toggle{width:44px;height:44px;color:var(--blue);border:1.5px solid var(--line);background:#fff}
+.site-header .search-open:hover,.site-header .menu-toggle:hover{background:var(--pale);transform:none}
+.bluehour .btn,.bluehour .site-header .donate,.btn{min-height:56px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;background:var(--blue);color:#fff;box-shadow:none;filter:none;gap:8px}
+.bluehour .btn:hover,.btn:hover,.bluehour .site-header .donate:hover{filter:none;transform:none;background:var(--prayer)}
+
+.bluehour .hero{background:var(--navy);color:#fff}
+.bluehour .veil{background:linear-gradient(90deg,#092145 0%,rgba(9,33,69,.94) 26%,rgba(9,33,69,.55) 46%,rgba(9,33,69,.08) 68%)}
+.bluehour h1,.bluehour .welcome h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,5vw,72px);letter-spacing:-.03em;line-height:1.05;color:#fff}
+.eyebrow{margin:0 0 16px;font:600 13px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--sky)}
+.bluehour .welcome p{color:#EAF4FE;font-size:18px;max-width:42ch;text-shadow:none}
+.hero-actions{gap:16px}
+.bluehour .hero-actions .btn.primary{background:#fff;color:var(--navy);border-radius:999px}
+.bluehour .hero-actions .btn.primary:hover{background:var(--pale);color:var(--navy)}
+.bluehour .second-action{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:999px;border:1.5px solid #fff;color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+.bluehour .second-action:hover{background:rgba(255,255,255,.1);text-decoration:none}
+.bluehour .controls{background:transparent;border:0;backdrop-filter:none}
+.bluehour .controls .icon-btn{width:44px;height:44px;border-radius:999px;border:1.5px solid rgba(255,255,255,.7);color:#fff}
+
+.bluehour .schedule-band{background:transparent;color:var(--heading);margin-top:-56px;position:relative;z-index:4}
+.bluehour .prayer-panel{background:#fff;border-radius:28px;box-shadow:0 24px 48px -28px rgba(8,32,68,.4);padding:24px 32px}
+.bluehour .prayer-top h2{font-family:var(--display);font-weight:700;font-size:32px;color:var(--heading)}
+.bluehour .sample{color:var(--body)}
+.bluehour .prayer-time{border:0;color:var(--heading);border-radius:14px}
+.bluehour .prayer-time dd{font-family:var(--sans);font-weight:700;color:inherit}
+.bluehour .prayer-time.highlighted{background:var(--navy);color:#fff;border-radius:14px}
+.bluehour .schedule-link{color:var(--link);text-decoration:none;font-weight:600}
+.bluehour .prayer-toggle{width:44px;height:44px;border-radius:999px;border-color:var(--line);color:var(--blue)}
+
+.quick{background:#fff;border:0;padding:32px 0 16px}
+.quick-grid{gap:16px}
+.quick-link,.quick-link+.quick-link{border:0;border-radius:28px;background:var(--mist);flex-direction:column;align-items:flex-start;padding:24px}
+.quick-link .icon,.quick-link>.icon{width:48px;height:48px;padding:12px;border-radius:999px;background:var(--pale);color:var(--blue)}
+.quick-link h3{color:var(--heading);font-family:var(--sans);font-weight:700;font-size:18px}
+.quick-link p{color:var(--body);font-size:16px}
+
+.learning{background:var(--pale);color:var(--heading)}
+.learning .section-backdrop,.learning:after{display:none}
+.learning-layout{padding-block:96px;min-height:0}
+.learning-intro h2,.learning-intro h2 em{font-family:var(--display);font-weight:700;font-style:normal;color:var(--heading);text-shadow:none;font-size:clamp(32px,4vw,48px)}
+.learning-intro p{color:var(--body);text-shadow:none;font-size:18px}
+.learning-intro .directory-link{background:var(--blue);color:#fff;border:0;border-radius:999px;min-height:56px;padding:0 28px;text-decoration:none;font-weight:600}
+.learning-intro .directory-link:hover{background:var(--prayer);color:#fff}
+.course-list{background:transparent;border:0;box-shadow:none}
+.course+.course{border:0}
+.course-picture{width:96px;height:120px;border-radius:48px 48px 16px 16px}
+.course{grid-template-columns:96px minmax(0,1fr)}
+.course-copy h3{font-family:var(--display);font-weight:700;font-size:26px;color:var(--heading)}
+.course-copy p{color:var(--body);font-size:16px}
+
+.civic-area{background:#fff;color:var(--heading);padding-block:96px}
+.civic-bg,.civic-area:before{display:none}
+.civic-intro h2,.civic-intro h2 em,.civic-intro,.civic-intro p{color:var(--heading);font-style:normal}
+.civic-intro h2,.civic-intro h2 em{font-family:var(--display);font-weight:700}
+.civic-intro p{color:var(--body);font-size:18px}
+.civic-eyebrow{color:var(--blue)}
+.civic-eyebrow:before,.civic-eyebrow:after{background:var(--blue)}
+.civic-area .directory-panel{background:var(--mist);border:0;border-radius:28px;box-shadow:none}
+.civic-area .directory-panel:hover{transform:none;box-shadow:none}
+.civic-area .photo-heading{border-radius:28px 28px 0 0;margin:0}
+.civic-area .photo-heading-content:before{background:var(--sky)}
+.bluehour .photo-heading h2{font-family:var(--display);font-weight:700;color:#fff}
+.civic-area .event-row,.civic-area .event-row+.event-row:before{border:0}
+.civic-area .event-row:hover{transform:none;background:var(--pale)}
+.civic-area .event-date{background:var(--navy);color:#fff;border-radius:14px;box-shadow:none}
+.civic-area .event-date span{color:var(--pale)}
+.civic-area .event-date b{font-family:var(--display);font-weight:700;color:#fff}
+.civic-area .event-copy h3{color:var(--heading);font-family:var(--sans);font-weight:700}
+.civic-area .event-copy p{color:var(--body)}
+.directory-link{color:var(--link);text-decoration:none;font-weight:600}
+.civic-area .directory-body>.directory-link{background:transparent;color:var(--link);box-shadow:none;min-height:44px;padding:0}
+.civic-area .service-visual{height:112px;background:var(--pale);border-radius:60px 60px 16px 16px;box-shadow:none;display:grid;place-items:center}
+.civic-area .service-visual>img,.civic-area .service-visual:after{display:none}
+.civic-area .service-sign{position:static;width:auto;height:auto;background:transparent;box-shadow:none;color:var(--blue)}
+.civic-area .service-sign .icon{width:32px;height:32px;stroke-width:1.75}
+.service-name{color:var(--heading);font-size:16px}
+.civic-area .service-tile:hover .service-visual{transform:none;box-shadow:none}
+
+.give-area{background:var(--navy);color:#fff;padding-block:96px}
+.give-bg,.give-area:before{display:none}
+.give-area .support h2,.give-area .support h2 em{font-family:var(--display);font-weight:700;font-style:normal;color:#fff;font-size:clamp(32px,4vw,48px)}
+.give-area .support p{color:#EAF4FE;font-size:18px}
+.give-eyebrow{color:var(--sky)}
+.give-eyebrow:before{background:var(--sky)}
+.bluehour .give-area .support .btn-gold,.fx-btn-gold{background:var(--blue);color:#fff;box-shadow:none;border-radius:999px;min-height:56px}
+.bluehour .give-area .support .btn-outline,.fx-btn-ghost{background:transparent;color:#fff;border:1.5px solid #fff;border-radius:999px;min-height:56px;box-shadow:none}
+.bluehour .give-area .support .btn-outline:hover,.fx-btn-ghost:hover{background:rgba(255,255,255,.08);transform:none}
+
+.quote-band{background:#fff;padding-block:96px}
+.quote-band blockquote{margin:0 auto;max-width:18em;text-align:center}
+.quote-band p{font-family:var(--display);font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.25;color:var(--heading)}
+.quote-band cite{display:block;margin-top:24px;font-style:normal;font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+
+.skyline{display:block;line-height:0;background:#fff;color:var(--navy)}
+.skyline svg{display:block;width:100%;height:72px}
+
+.site-footer.fx{background:var(--navy);color:#EAF4FE}
+.site-footer.fx:after{display:none}
+.fx-brand .brand{background:#fff;border-radius:20px;padding:22px 28px;width:fit-content}
+.fx-brand .brand-mark{height:44px!important;width:auto!important;max-width:200px}
+.fx-brand>p,.fx-give>p,.fx-bottom p,.fcol li a{color:#EAF4FE}
+.fcol h3,.fx-meta .icon,.fx-link{color:var(--sky)}
+.fx-cta{background:rgba(255,255,255,.06);border:0;border-radius:28px;box-shadow:none}
+.fx-cta-icon{background:#fff;color:var(--blue);box-shadow:none}
+.fx-cta h2,.fx-cta p{color:#fff}
+.fx-cta p,.site-footer a{color:#EAF4FE}
+
+.ask-fab{background:var(--blue);border:0;box-shadow:0 16px 32px -16px rgba(9,33,69,.55);min-height:56px}
+.ask-fab:before{border-color:var(--sky)}
+.ask-fab-icon{background:#fff;color:var(--blue)}
+.ask-fab:hover{transform:none}
+
+.search-dialog{border:0;border-radius:28px}
+.search-input{border:1.5px solid var(--line);border-radius:999px;min-height:56px;font-size:16px}
+
+@media(max-width:1024px){
+  .site-header .desktop-nav,.site-header .desktop-nav.is-open{background:#fff;color:var(--heading);border:0;border-top:1px solid var(--line);box-shadow:none;border-radius:0 0 28px 28px}
+  .site-header .nav-link{color:var(--heading)}
+  .site-header .nav-link[aria-current]{background:var(--pale);color:var(--heading);box-shadow:none}
+  .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bluehour .prayer-panel{padding:16px}
+}
+@media(max-width:639px){
+  body{font-size:16px}
+  .brand-mark{height:40px}
+  .site-header .mainbar{min-height:72px}
+  .bluehour .site-header .donate{min-height:44px;padding:0 16px}
+  .bluehour h1{font-size:40px}
+  .bluehour .schedule-band{margin-top:-28px}
+  .learning-layout,.civic-area,.give-area,.quote-band{padding-block:48px}
+  .course{grid-template-columns:72px minmax(0,1fr)}
+  .course-picture{width:72px;height:96px;border-radius:36px 36px 16px 16px}
+  .quick-grid{grid-template-columns:1fr 1fr}
+  .fx-brand .brand{padding:16px 18px}
+}
+@media(prefers-reduced-motion:reduce){.ask-fab:before{animation:none}.gallery-img{transition:none}}
